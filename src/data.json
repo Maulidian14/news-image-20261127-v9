@@ -1,0 +1,673 @@
+{
+  "cards": [
+    {
+      "city": "GULF OF OMAN",
+      "deck": "Palau-flagged tanker struck off Bandar Abbas; crew unharmed.",
+      "headline": "US disables Iran blockade runner",
+      "icon": "ship",
+      "n": 1,
+      "region": "MIDDLE EAST",
+      "source": "CENTCOM",
+      "tag": "OFFICIAL",
+      "utc": "03:12",
+      "why": "15th shadow-fleet vessel disabled."
+    },
+    {
+      "city": "SHANGHAI",
+      "deck": "CSI 300 jumps 4.2% as state funds buy.",
+      "headline": "China's stocks soar",
+      "icon": "chart",
+      "n": 2,
+      "region": "EAST ASIA",
+      "source": "REUTERS",
+      "tag": "OFFICIAL",
+      "utc": "07:45",
+      "why": "Biggest rally since Oct 2024."
+    },
+    {
+      "city": "WELLINGTON",
+      "deck": "National bloc wins 65 of 130; Opportunity Party holds 7.",
+      "headline": "NZ coalition one seat short",
+      "icon": "ballot",
+      "n": 3,
+      "region": "OCEANIA",
+      "source": "ELECTORAL COMMISSION",
+      "tag": "OFFICIAL",
+      "utc": "11:20",
+      "why": "A 7-MP party decides the government."
+    },
+    {
+      "city": "KYIV",
+      "deck": "110 downed; 27 sites hit; one killed in Zaporizhzhia.",
+      "headline": "Russia fires 155 drones",
+      "icon": "drone",
+      "n": 4,
+      "region": "E. EUROPE",
+      "source": "UKRINFORM",
+      "tag": "OFFICIAL",
+      "utc": "06:40",
+      "why": "Jet-powered Shaheds: a faster threat."
+    },
+    {
+      "city": "BERLIN",
+      "deck": "Bundestag votes 317–260; borrowing €210.4bn.",
+      "headline": "Germany passes €556bn budget",
+      "icon": "capitol",
+      "n": 5,
+      "region": "EUROPE",
+      "source": "BUNDESTAG",
+      "tag": "OFFICIAL",
+      "utc": "10:15",
+      "why": "Defence €109.7bn — post-war scale."
+    },
+    {
+      "city": "MOMBASA",
+      "deck": "Cult leader convicted of 123 counts of manslaughter.",
+      "headline": "Mackenzie guilty in Kenya",
+      "icon": "gavel",
+      "n": 6,
+      "region": "AFRICA",
+      "source": "REUTERS",
+      "tag": "OFFICIAL",
+      "utc": "13:30",
+      "why": "200 years for 191 murders."
+    },
+    {
+      "city": "OTTAWA",
+      "deck": "Quebec's law survives 6–1; face-covering rule struck.",
+      "headline": "Canada's top court upholds Bill 21",
+      "icon": "scales",
+      "n": 7,
+      "region": "N. AMERICA",
+      "source": "SUPREME COURT OF CANADA",
+      "tag": "OFFICIAL",
+      "utc": "14:55",
+      "why": "Notwithstanding clause stands."
+    },
+    {
+      "city": "LONDON",
+      "deck": "DWP services offline since Thu night; payments unaffected.",
+      "headline": "Cyber incident hits UK benefits",
+      "icon": "shield",
+      "n": 8,
+      "region": "EUROPE",
+      "source": "GOV.UK",
+      "tag": "OFFICIAL",
+      "utc": "09:05",
+      "why": "No evidence of data loss."
+    },
+    {
+      "city": "NEW DELHI",
+      "deck": "Lok Sabha to grow 543 → ~816 seats; 33% women.",
+      "headline": "India backs 50% bigger parliament",
+      "icon": "capitol",
+      "n": 9,
+      "region": "SOUTH ASIA",
+      "source": "THE HINDU",
+      "tag": "OFFICIAL",
+      "utc": "12:40",
+      "why": "Frozen till 2051; sitting Mon."
+    },
+    {
+      "city": "TOKYO",
+      "deck": "114.81 in Tokyo short programme beats Chen's 113.97.",
+      "headline": "Malinin smashes world record",
+      "icon": "skate",
+      "n": 10,
+      "region": "EAST ASIA",
+      "source": "ISU",
+      "tag": "OFFICIAL",
+      "utc": "08:20",
+      "why": "Olympic favourite status sealed."
+    },
+    {
+      "city": "MEXICO CITY",
+      "deck": "Sheinbaum files formal complaint over DEA Sinaloa line.",
+      "headline": "Mexico protests US tip line",
+      "icon": "megaphone",
+      "n": 11,
+      "region": "LATIN AMERICA",
+      "source": "REUTERS",
+      "tag": "OFFICIAL",
+      "utc": "16:10",
+      "why": "'Coordination, not subordination.'"
+    },
+    {
+      "city": "ROME",
+      "deck": "UN warns of famine risk in Sudan, Gaza, Yemen and more.",
+      "headline": "Hunger grips 16 hotspots",
+      "icon": "wheat",
+      "n": 12,
+      "region": "WORLD",
+      "source": "FAO / WFP",
+      "tag": "REPORTED",
+      "utc": "05:30",
+      "why": "Worst outlook in years."
+    },
+    {
+      "city": "BOGOR",
+      "deck": "13 dead, 14 missing after flooded Pongkor gold mine.",
+      "headline": "Indonesia ends search for miners",
+      "icon": "helmet",
+      "n": 13,
+      "region": "SE ASIA",
+      "source": "BASARNAS",
+      "tag": "OFFICIAL",
+      "utc": "13:00",
+      "why": "11 escaped alive."
+    }
+  ],
+  "datecheck": {
+    "leftout": [
+      {
+        "date": "25 NOV",
+        "text": "Macy's parade postponed — first in 100 years (decided Wed)."
+      },
+      {
+        "date": "26 NOV",
+        "text": "Kuwait strike hurt 2 Italian technicians; Jazan refinery hit."
+      },
+      {
+        "date": "26 NOV",
+        "text": "Thanksgiving storm makes landfall; AFP Forum hacked 1:30am."
+      },
+      {
+        "date": "26 NOV",
+        "text": "Norse Atlantic suspends flights after 'critical' warning."
+      }
+    ],
+    "notyet": [
+      {
+        "date": "28 NOV",
+        "text": "Taiwan recall vote; Victoria state election."
+      },
+      {
+        "date": "29 NOV",
+        "text": "Spain votes; Davis Cup final in Bologna."
+      },
+      {
+        "date": "30 NOV",
+        "text": "India special session on delimitation."
+      }
+    ]
+  },
+  "list": [
+    {
+      "city": "NEW YORK",
+      "deck": "$9.7bn by 6:30pm ET, up 12.8%.",
+      "headline": "Black Friday online sales head for $13bn",
+      "n": 14,
+      "region": "N. AMERICA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "NEW YORK",
+      "deck": "Wettest Thanksgiving: 2.18in in Central Park.",
+      "headline": "Nor'easter leaves 900,000+ in the dark",
+      "n": 15,
+      "region": "N. AMERICA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "WASHINGTON",
+      "deck": "Dozens of defence systems hit.",
+      "headline": "Hackers breach Air Force Cloud One",
+      "n": 16,
+      "region": "N. AMERICA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "WASHINGTON",
+      "deck": "Calls 4.3% growth 'fake'.",
+      "headline": "Trump demands GDP probe",
+      "n": 17,
+      "region": "N. AMERICA",
+      "source": "TBR"
+    },
+    {
+      "city": "WASHINGTON",
+      "deck": "Dell, Super Micro hit by new US rule.",
+      "headline": "Nvidia halts AI server shipments to SE Asia",
+      "n": 18,
+      "region": "N. AMERICA",
+      "source": "TBR"
+    },
+    {
+      "city": "WASHINGTON",
+      "deck": "Justices take up border powers case.",
+      "headline": "Supreme Court to weigh Trump asylum suspension",
+      "n": 19,
+      "region": "N. AMERICA",
+      "source": "TBR"
+    },
+    {
+      "city": "WASHINGTON",
+      "deck": "Targets Japan, Malaysia, Singapore, Vietnam.",
+      "headline": "Trump proposes tariffs on 14 partners",
+      "n": 20,
+      "region": "N. AMERICA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "BRASÍLIA",
+      "deck": "103.7m in work, a record.",
+      "headline": "Brazil jobless rate matches record low 5.1%",
+      "n": 21,
+      "region": "LATIN AMERICA",
+      "source": "IBGE"
+    },
+    {
+      "city": "CARACAS",
+      "deck": "Move comes ahead of Sunday's vote.",
+      "headline": "Venezuela weighs easing curbs on opposition",
+      "n": 22,
+      "region": "LATIN AMERICA",
+      "source": "OC"
+    },
+    {
+      "city": "LIMA",
+      "deck": "Mi-17 down in VRAEM; pilot survives.",
+      "headline": "Eight killed in army helicopter crash",
+      "n": 23,
+      "region": "LATIN AMERICA",
+      "source": "XINHUA"
+    },
+    {
+      "city": "SAN JOSÉ",
+      "deck": "UN rights chief 'deeply concerned'.",
+      "headline": "Costa Rica bars UN rapporteur",
+      "n": 24,
+      "region": "LATIN AMERICA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "MONTEVIDEO",
+      "deck": "Members push early conclusion.",
+      "headline": "Uruguay's CPTPP entry nears finish",
+      "n": 25,
+      "region": "LATIN AMERICA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "BRUSSELS",
+      "deck": "€45bn Ukraine loan deferred.",
+      "headline": "EU summit ends with no budget deal",
+      "n": 26,
+      "region": "EUROPE",
+      "source": "AP"
+    },
+    {
+      "city": "PARIS",
+      "deck": "Q3 revised to −0.2%; exports fall 1.6%.",
+      "headline": "France slips into recession",
+      "n": 27,
+      "region": "EUROPE",
+      "source": "INSEE"
+    },
+    {
+      "city": "PARIS",
+      "deck": "Down from 3.4% in October, INSEE says.",
+      "headline": "French inflation eases to 2.9%",
+      "n": 28,
+      "region": "EUROPE",
+      "source": "INSEE"
+    },
+    {
+      "city": "OSLO",
+      "deck": "All flights cancelled.",
+      "headline": "Norse Atlantic unit files for bankruptcy",
+      "n": 29,
+      "region": "EUROPE",
+      "source": "REUTERS"
+    },
+    {
+      "city": "PARIS",
+      "deck": "Hack began 1:30am Thu; no culprit named.",
+      "headline": "AFP Forum still offline after cyberattack",
+      "n": 30,
+      "region": "EUROPE",
+      "source": "AFP"
+    },
+    {
+      "city": "MADRID",
+      "deck": "PM makes final pitch to defy the polls.",
+      "headline": "Spain votes Sunday; Sánchez trails",
+      "n": 31,
+      "region": "EUROPE",
+      "source": "REUTERS"
+    },
+    {
+      "city": "FRANKFURT",
+      "deck": "Lagarde steps down in Feb.",
+      "headline": "ECB pick: de Cos to succeed Lagarde",
+      "n": 32,
+      "region": "EUROPE",
+      "source": "TBR"
+    },
+    {
+      "city": "KYIV",
+      "deck": "'Patriot delays cost lives.'",
+      "headline": "Zelensky tells BBC: Putin 'can't be a friend'",
+      "n": 33,
+      "region": "E. EUROPE",
+      "source": "BBC"
+    },
+    {
+      "city": "BOLOGNA",
+      "deck": "Musetti stars in 2–1 win over Czechia.",
+      "headline": "Italy reach Davis Cup final",
+      "n": 34,
+      "region": "EUROPE",
+      "source": "ATP"
+    },
+    {
+      "city": "KUWAIT CITY",
+      "deck": "Thu attack hurt 2 Italians.",
+      "headline": "Italy summons Iran envoy over Kuwait attack",
+      "n": 35,
+      "region": "MIDDLE EAST",
+      "source": "TBS"
+    },
+    {
+      "city": "GAZA CITY",
+      "deck": "Abu Nada dead; Doha talks collapse.",
+      "headline": "Israeli strikes kill 10, incl. Hamas official",
+      "n": 36,
+      "region": "MIDDLE EAST",
+      "source": "ANI"
+    },
+    {
+      "city": "ANKARA",
+      "deck": "Pact with Pakistan, Saudi Arabia.",
+      "headline": "Erdogan signs Mecca defence pact",
+      "n": 37,
+      "region": "MIDDLE EAST",
+      "source": "ANI"
+    },
+    {
+      "city": "KAMPALA",
+      "deck": "Tested in children 1+; 224 volunteers.",
+      "headline": "Uganda launches Africa's first mRNA Ebola trial",
+      "n": 38,
+      "region": "AFRICA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "KINSHASA",
+      "deck": "5,904 deaths; 2nd-largest on record.",
+      "headline": "Congo Ebola toll passes 12,000 cases",
+      "n": 39,
+      "region": "AFRICA",
+      "source": "ANI"
+    },
+    {
+      "city": "KARACHI",
+      "deck": "Five-storey block falls.",
+      "headline": "Building collapse kills 7, 14 missing",
+      "n": 40,
+      "region": "SOUTH ASIA",
+      "source": "ANI"
+    },
+    {
+      "city": "TOKYO",
+      "deck": "BOJ under pressure to hike.",
+      "headline": "Core inflation hits 2.9%, a 16-month high",
+      "n": 41,
+      "region": "EAST ASIA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "PYONGYANG",
+      "deck": "Wider tactical nuclear deployment.",
+      "headline": "Kim tours nuclear weapons factories",
+      "n": 42,
+      "region": "EAST ASIA",
+      "source": "KCNA"
+    },
+    {
+      "city": "HANOI",
+      "deck": "Biggest expansion yet.",
+      "headline": "CPTPP opens talks with UAE, Indonesia, Philippines",
+      "n": 43,
+      "region": "SE ASIA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "HANOI",
+      "deck": "Talks done in May; signature skipped.",
+      "headline": "Costa Rica holds off signing CPTPP protocol",
+      "n": 44,
+      "region": "SE ASIA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "CANBERRA",
+      "deck": "Named over 2024 Sydney, Melbourne attacks.",
+      "headline": "Australia sanctions two over Iran-linked arson",
+      "n": 45,
+      "region": "OCEANIA",
+      "source": "REUTERS"
+    },
+    {
+      "city": "CHRISTCHURCH",
+      "deck": "Latham 59 in his 300th match.",
+      "headline": "Black Caps reach 246/5 on day one",
+      "n": 46,
+      "region": "OCEANIA",
+      "source": "ICC"
+    },
+    {
+      "city": "OIL",
+      "deck": "Brent nears $98; first weekly gain in a month.",
+      "headline": "Oil climbs as Hormuz attacks bite",
+      "n": 47,
+      "region": "WORLD",
+      "source": "REUTERS"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "DRONES FIRED AT UKRAINE",
+      "value": "155"
+    },
+    {
+      "label": "CSI 300 JUMP IN CHINA",
+      "value": "+4.2%"
+    },
+    {
+      "label": "NZ COALITION SEATS",
+      "value": "65/130"
+    },
+    {
+      "label": "GERMAN BUDGET",
+      "value": "€556bn"
+    },
+    {
+      "label": "MACKENZIE MANSLAUGHTER COUNTS",
+      "value": "123"
+    }
+  ],
+  "pins": [
+    {
+      "city": "Gulf of Oman",
+      "n": 1,
+      "x": 198,
+      "y": 65
+    },
+    {
+      "city": "Shanghai",
+      "n": 2,
+      "x": 251,
+      "y": 59
+    },
+    {
+      "city": "Wellington",
+      "n": 3,
+      "x": 293,
+      "y": 128
+    },
+    {
+      "city": "Kyiv",
+      "n": 4,
+      "x": 177,
+      "y": 42
+    },
+    {
+      "city": "Berlin",
+      "n": 5,
+      "x": 163,
+      "y": 36
+    },
+    {
+      "city": "Mombasa",
+      "n": 6,
+      "x": 183,
+      "y": 94
+    },
+    {
+      "city": "Ottawa",
+      "n": 7,
+      "x": 87,
+      "y": 45
+    },
+    {
+      "city": "London",
+      "n": 8,
+      "x": 148,
+      "y": 37
+    },
+    {
+      "city": "New Delhi",
+      "n": 9,
+      "x": 214,
+      "y": 62
+    },
+    {
+      "city": "Tokyo",
+      "n": 10,
+      "x": 267,
+      "y": 54
+    },
+    {
+      "city": "Mexico City",
+      "n": 11,
+      "x": 68,
+      "y": 71
+    },
+    {
+      "city": "Rome",
+      "n": 12,
+      "x": 158,
+      "y": 50
+    },
+    {
+      "city": "Bogor",
+      "n": 13,
+      "x": 239,
+      "y": 96
+    },
+    {
+      "city": "Brasília",
+      "n": 14,
+      "x": 110,
+      "y": 106
+    },
+    {
+      "city": "Canberra",
+      "n": 15,
+      "x": 274,
+      "y": 125
+    },
+    {
+      "city": "Hanoi",
+      "n": 16,
+      "x": 238,
+      "y": 69
+    }
+  ],
+  "regions": [
+    {
+      "count": 8,
+      "name": "N. AMERICA"
+    },
+    {
+      "count": 6,
+      "name": "LATIN AMERICA"
+    },
+    {
+      "count": 10,
+      "name": "EUROPE"
+    },
+    {
+      "count": 2,
+      "name": "E. EUROPE"
+    },
+    {
+      "count": 4,
+      "name": "MIDDLE EAST"
+    },
+    {
+      "count": 3,
+      "name": "AFRICA"
+    },
+    {
+      "count": 2,
+      "name": "SOUTH ASIA"
+    },
+    {
+      "count": 4,
+      "name": "EAST ASIA"
+    },
+    {
+      "count": 3,
+      "name": "SE ASIA"
+    },
+    {
+      "count": 3,
+      "name": "OCEANIA"
+    },
+    {
+      "count": 2,
+      "name": "WORLD"
+    }
+  ],
+  "subheadline": [
+    "US disables Iran blockade runner",
+    "China's stocks soar 4.2%",
+    "New Zealand coalition one seat short"
+  ],
+  "subtitle": "Friday 27 November 2026 — 47 stories · 11 regions · one day, the whole planet",
+  "title": "THE WORLD IN ONE DAY",
+  "utc": [
+    {
+      "city": "GULF OF OMAN",
+      "text": "Tanker disabled",
+      "time": "03:12"
+    },
+    {
+      "city": "KYIV",
+      "text": "155 drones",
+      "time": "06:40"
+    },
+    {
+      "city": "SHANGHAI",
+      "text": "Stocks +4.2%",
+      "time": "07:45"
+    },
+    {
+      "city": "TOKYO",
+      "text": "Malinin record",
+      "time": "08:20"
+    },
+    {
+      "city": "BERLIN",
+      "text": "Budget passes",
+      "time": "10:15"
+    },
+    {
+      "city": "WELLINGTON",
+      "text": "Coalition short",
+      "time": "11:20"
+    }
+  ]
+}
