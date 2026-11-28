@@ -29,9 +29,13 @@ the search for its trapped gold miners.
 
 - `src/data.json` — all 47 stories (headline, deck, why-it-matters, source,
   region, city, UTC time) plus the map pins and the date check.
-- `src/build.mjs` — generates `render.html` (1024×1024) from the data, with
-  validation: 47 stories, 13 cards, 34 list items, regions summing to 47,
-  headlines of at most 6 words, text budgets that guarantee no clipping.
+- `src/build.mjs` — validates `src/data.json` (47 stories, 13 cards,
+  34 list items, regions summing to 47, headlines of at most 6 words),
+  cross-checks every headline and deck against `render.html`, then
+  screenshots `render.html` at 1024×1024 into `entry.png` with a local
+  headless Chromium (no network, no downloads). It never regenerates
+  `render.html`: the page is authored by hand, so the build cannot drift
+  from what was written.
 - `render.html` — the page itself: hand-drawn flat SVG scenes per card,
   a simplified world map with numbered pins, date-check box, how-sure legend.
 - `main.ts` — the entrypoint. It copies the shipped `entry.png` to the

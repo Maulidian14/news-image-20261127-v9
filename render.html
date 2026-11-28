@@ -1,253 +1,390 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#f6f0dd;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a}
-.page{width:1024px;height:1024px;padding:0 16px;overflow:hidden}
-.topband{height:22px;background:#16233f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:bold;letter-spacing:2px}
-.masthead{text-align:center;padding:5px 0 0}
-.masthead h1{font-family:Georgia,'Times New Roman',serif;font-size:38px;line-height:1.02;color:#16233f;letter-spacing:1.5px}
-.subtitle{font-size:11px;font-style:italic;color:#5a5a52;margin-top:2px}
-.subhead{text-align:center;font-family:Georgia,serif;font-style:italic;font-size:13.5px;color:#b42318;padding:2px 0}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:1px 0}
-.chip{font-size:8.5px;font-weight:bold;color:#16233f;background:#fffef8;border:1px solid #16233f;border-radius:10px;padding:2px 6px;white-space:nowrap}
-.utc{background:#f0e6c8;border-top:1px solid #d8c98f;border-bottom:1px solid #d8c98f;height:18px;display:flex;align-items:center;justify-content:center;font-size:9px;color:#333;gap:8px}
-.utc .u{white-space:nowrap}
-.utc b{color:#16233f}.udot{color:#b98a1d}
-.numbers{display:flex;height:30px;border-bottom:2px solid #16233f}
-.num{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid #d8d2b8}
-.num:last-child{border-right:none}
-.nv{font-family:Georgia,serif;font-size:19px;font-weight:bold;color:#16233f;line-height:1}
-.nl{font-size:7px;letter-spacing:.6px;color:#5a5a52;margin-top:2px}
-.hero-big{display:flex;gap:6px;margin-top:4px}
-.hero-small{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:4px}
-.card{background:#fffef8;border:1px solid #c9c2a8;border-radius:3px;overflow:hidden;display:flex;flex-direction:column}
-.card.big{width:325px;height:148px}
-.card.sm{height:138px}
-.illus{position:relative;flex:none}
-.card.big .illus{height:52px}.card.sm .illus{height:40px}
-.illus svg{width:100%;height:100%;display:block}
-.badge{position:absolute;top:4px;left:4px;background:#16233f;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold}
-.card.big .badge{width:20px;height:20px;font-size:12px}
-.card.sm .badge{width:17px;height:17px;font-size:10.5px}
-.cbody{padding:4px 7px 5px;display:flex;flex-direction:column;flex:1;min-height:0}
-.city{font-size:8px;font-weight:bold;letter-spacing:1px;color:#b42318;white-space:nowrap;overflow:hidden}
-.card.big .hl{font-family:Georgia,serif;font-size:15.5px;font-weight:bold;line-height:1.12;color:#16233f;margin:2px 0}
-.card.sm .hl{font-family:Georgia,serif;font-size:11.5px;font-weight:bold;line-height:1.12;color:#16233f;margin:2px 0}
-.card.big .deck{font-size:10px;line-height:1.25;color:#333}
-.card.sm .deck{font-size:9px;line-height:1.22;color:#333}
-.why{font-size:9px;line-height:1.22;color:#444;margin-top:2px}
-.card.sm .why{font-size:8.5px}
-.whylabel{font-weight:bold;color:#b42318;font-size:8px}
-.cfoot{margin-top:auto;padding-top:3px;border-top:1px solid #e5dfc9;display:flex;justify-content:space-between;align-items:center}
-.tag{font-size:7.5px;font-weight:bold;padding:1px 5px;border-radius:2px;letter-spacing:.5px}
-.tag-off{background:#16233f;color:#fff}
-.tag-rep{background:#c9a227;color:#16233f}
-.src{font-size:7.5px;color:#777;letter-spacing:.4px}
-.alsoon{margin-top:5px}
-.alsoon h2{font-size:10.5px;font-weight:bold;color:#16233f;border-bottom:2px solid #16233f;padding-bottom:2px;letter-spacing:.5px}
-.list{columns:3;column-gap:14px;margin-top:3px}
-.li{font-size:8px;line-height:1.25;color:#1a1a1a;margin-bottom:1.5px;break-inside:avoid}
-.ln{font-weight:bold;color:#16233f}
-.lcity{font-weight:bold}
-.ldeck{color:#555}
-.lsrc{font-size:7px;color:#888}
-.bottom{display:flex;gap:10px;margin-top:5px}
-.bcol{border:1px solid #c9c2a8;background:#fffef8;border-radius:3px;padding:4px 6px}
-.bcol h3{font-size:9px;font-weight:bold;color:#16233f;letter-spacing:.8px;margin-bottom:3px}
-.mapcol{width:232px;flex:none}
-.dcwrap{flex:1;display:flex;gap:10px}
-.dcbox{flex:1}
-.dcbox h4{font-size:8px;font-weight:bold;color:#b42318;letter-spacing:.6px;margin-bottom:2px}
-.dc{font-size:7.5px;line-height:1.25;color:#333;margin-bottom:2px}
-.dc b{color:#16233f}
-.legendcol{width:300px;flex:none}
-.legendcol p{font-size:7.5px;line-height:1.3;color:#333;margin-bottom:3px}
-.sw{display:inline-block;width:8px;height:8px;border-radius:2px;vertical-align:-1px;margin-right:2px}
-.footer{margin-top:4px;border-top:1px solid #c9c2a8;padding-top:3px;font-size:6.5px;line-height:1.35;color:#666}
-.footer b{color:#16233f}
-</style></head><body><div class="page">
-<div class="topband">47 STORIES &nbsp;·&nbsp; 11 REGIONS &nbsp;·&nbsp; ALL FROM FRIDAY 27 NOVEMBER 2026</div>
-<div class="masthead"><h1>THE WORLD IN ONE DAY</h1><div class="subtitle">Friday 27 November 2026 — 47 stories · 11 regions · one day, the whole planet</div></div>
-<div class="subhead">US disables Iran blockade runner &nbsp;·&nbsp; China's stocks soar 4.2% &nbsp;·&nbsp; New Zealand coalition one seat short</div>
-<div class="chips"><span class="chip">N. AMERICA 8</span><span class="chip">LATIN AMERICA 6</span><span class="chip">EUROPE 10</span><span class="chip">E. EUROPE 2</span><span class="chip">MIDDLE EAST 4</span><span class="chip">AFRICA 3</span><span class="chip">SOUTH ASIA 2</span><span class="chip">EAST ASIA 4</span><span class="chip">SE ASIA 3</span><span class="chip">OCEANIA 3</span><span class="chip">WORLD 2</span></div>
-<div class="utc"><span class="u"><b>03:12</b> GULF OF OMAN — Tanker disabled</span><span class="udot">·</span><span class="u"><b>06:40</b> KYIV — 155 drones</span><span class="udot">·</span><span class="u"><b>07:45</b> SHANGHAI — Stocks +4.2%</span><span class="udot">·</span><span class="u"><b>08:20</b> TOKYO — Malinin record</span><span class="udot">·</span><span class="u"><b>10:15</b> BERLIN — Budget passes</span><span class="udot">·</span><span class="u"><b>11:20</b> WELLINGTON — Coalition short</span></div>
-<div class="numbers"><div class="num"><div class="nv">155</div><div class="nl">DRONES FIRED AT UKRAINE</div></div><div class="num"><div class="nv">+4.2%</div><div class="nl">CSI 300 JUMP IN CHINA</div></div><div class="num"><div class="nv">65/130</div><div class="nl">NZ COALITION SEATS</div></div><div class="num"><div class="nv">€556bn</div><div class="nl">GERMAN BUDGET</div></div><div class="num"><div class="nv">123</div><div class="nl">MACKENZIE MANSLAUGHTER COUNTS</div></div></div>
-<div class="hero-big"><div class="card big">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#d8e9f5"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><path d="M0 32 L100 32 L100 44 L0 44 Z" fill="#9db8cc"/><polygon points="28,24 72,24 66,33 34,33" fill="#16233f"/><rect x="48" y="8" width="3" height="17" fill="#16233f"/><polygon points="51,8 63,12 51,16" fill="#b42318"/><path d="M8 38 q4 -3 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" stroke="#fff" stroke-width="1.6" fill="none"/></svg><span class="badge">1</span></div>
-  <div class="cbody">
-    <div class="city">GULF OF OMAN · MIDDLE EAST</div>
-    <div class="hl">US disables Iran blockade runner</div>
-    <div class="deck">Palau-flagged tanker struck off Bandar Abbas; crew unharmed.</div>
-    <div class="why"><span class="whylabel">WHY IT MATTERS</span> 15th shadow-fleet vessel disabled.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">CENTCOM</span></div>
-  </div></div>
-<div class="card big">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#fde9d8"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><line x1="14" y1="38" x2="88" y2="38" stroke="#16233f" stroke-width="2"/><rect x="20" y="28" width="10" height="10" fill="#16233f"/><rect x="38" y="20" width="10" height="18" fill="#16233f"/><rect x="56" y="12" width="10" height="26" fill="#b42318"/><polyline points="18,26 42,16 60,10 84,4" stroke="#b42318" stroke-width="2" fill="none"/><polygon points="84,4 78,4 83,10" fill="#b42318"/></svg><span class="badge">2</span></div>
-  <div class="cbody">
-    <div class="city">SHANGHAI · EAST ASIA</div>
-    <div class="hl">China's stocks soar</div>
-    <div class="deck">CSI 300 jumps 4.2% as state funds buy.</div>
-    <div class="why"><span class="whylabel">WHY IT MATTERS</span> Biggest rally since Oct 2024.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">REUTERS</span></div>
-  </div></div>
-<div class="card big">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#e2f0db"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><rect x="30" y="22" width="40" height="16" fill="#16233f"/><rect x="38" y="19" width="24" height="3" fill="#b42318"/><rect x="42" y="6" width="16" height="13" fill="#fff" stroke="#16233f"/><line x1="45" y1="10" x2="55" y2="10" stroke="#16233f"/><line x1="45" y1="14" x2="55" y2="14" stroke="#16233f"/></svg><span class="badge">3</span></div>
-  <div class="cbody">
-    <div class="city">WELLINGTON · OCEANIA</div>
-    <div class="hl">NZ coalition one seat short</div>
-    <div class="deck">National bloc wins 65 of 130; Opportunity Party holds 7.</div>
-    <div class="why"><span class="whylabel">WHY IT MATTERS</span> A 7-MP party decides the government.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">ELECTORAL COMMISSION</span></div>
-  </div></div></div>
-<div class="hero-small"><div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#f7e3ee"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><ellipse cx="50" cy="24" rx="15" ry="6" fill="#16233f"/><circle cx="50" cy="24" r="2.5" fill="#b42318"/><line x1="22" y1="14" x2="40" y2="14" stroke="#16233f" stroke-width="2.5"/><line x1="60" y1="14" x2="78" y2="14" stroke="#16233f" stroke-width="2.5"/><line x1="32" y1="16" x2="38" y2="22" stroke="#16233f" stroke-width="2"/><line x1="68" y1="16" x2="62" y2="22" stroke="#16233f" stroke-width="2"/><line x1="42" y1="29" x2="38" y2="36" stroke="#16233f" stroke-width="2"/><line x1="58" y1="29" x2="62" y2="36" stroke="#16233f" stroke-width="2"/></svg><span class="badge">4</span></div>
-  <div class="cbody">
-    <div class="city">KYIV · E. EUROPE</div>
-    <div class="hl">Russia fires 155 drones</div>
-    <div class="deck">110 downed; 27 sites hit; one killed in Zaporizhzhia.</div>
-    <div class="why"><span class="whylabel">WHY</span> Jet-powered Shaheds: a faster threat.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">UKRINFORM</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#fdf3c2"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><path d="M34 26 a16 16 0 0 1 32 0 Z" fill="#16233f"/><rect x="48" y="6" width="4" height="6" fill="#16233f"/><circle cx="50" cy="5" r="2" fill="#b42318"/><rect x="30" y="26" width="40" height="3" fill="#16233f"/><rect x="34" y="29" width="4" height="9" fill="#16233f"/><rect x="48" y="29" width="4" height="9" fill="#16233f"/><rect x="62" y="29" width="4" height="9" fill="#16233f"/><rect x="28" y="38" width="44" height="3" fill="#16233f"/></svg><span class="badge">5</span></div>
-  <div class="cbody">
-    <div class="city">BERLIN · EUROPE</div>
-    <div class="hl">Germany passes €556bn budget</div>
-    <div class="deck">Bundestag votes 317–260; borrowing €210.4bn.</div>
-    <div class="why"><span class="whylabel">WHY</span> Defence €109.7bn — post-war scale.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">BUNDESTAG</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#e7e1f6"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><g transform="rotate(35 50 22)"><rect x="34" y="16" width="32" height="11" rx="2" fill="#16233f"/><rect x="30" y="14" width="6" height="15" rx="2" fill="#b42318"/><rect x="66" y="14" width="6" height="15" rx="2" fill="#b42318"/></g><line x1="38" y1="30" x2="56" y2="40" stroke="#16233f" stroke-width="4"/><rect x="52" y="38" width="22" height="3" fill="#16233f"/></svg><span class="badge">6</span></div>
-  <div class="cbody">
-    <div class="city">MOMBASA · AFRICA</div>
-    <div class="hl">Mackenzie guilty in Kenya</div>
-    <div class="deck">Cult leader convicted of 123 counts of manslaughter.</div>
-    <div class="why"><span class="whylabel">WHY</span> 200 years for 191 murders.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">REUTERS</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#d8e9f5"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><line x1="50" y1="6" x2="50" y2="38" stroke="#16233f" stroke-width="2.5"/><line x1="28" y1="12" x2="72" y2="12" stroke="#16233f" stroke-width="2.5"/><path d="M28 12 L20 26 a8 8 0 0 0 16 0 Z" fill="#16233f"/><path d="M72 12 L64 26 a8 8 0 0 0 16 0 Z" fill="#16233f"/><rect x="42" y="38" width="16" height="3" fill="#16233f"/><circle cx="50" cy="6" r="3" fill="#b42318"/></svg><span class="badge">7</span></div>
-  <div class="cbody">
-    <div class="city">OTTAWA · N. AMERICA</div>
-    <div class="hl">Canada's top court upholds Bill 21</div>
-    <div class="deck">Quebec's law survives 6–1; face-covering rule struck.</div>
-    <div class="why"><span class="whylabel">WHY</span> Notwithstanding clause stands.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">SUPREME COURT OF CANADA</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#fde9d8"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><path d="M50 5 L74 12 L74 24 C74 34 62 40 50 42 C38 40 26 34 26 24 L26 12 Z" fill="#16233f"/><polyline points="40,22 47,29 62,15" stroke="#fff" stroke-width="3.5" fill="none"/></svg><span class="badge">8</span></div>
-  <div class="cbody">
-    <div class="city">LONDON · EUROPE</div>
-    <div class="hl">Cyber incident hits UK benefits</div>
-    <div class="deck">DWP services offline since Thu night; payments unaffected.</div>
-    <div class="why"><span class="whylabel">WHY</span> No evidence of data loss.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">GOV.UK</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#e2f0db"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><path d="M34 26 a16 16 0 0 1 32 0 Z" fill="#16233f"/><rect x="48" y="6" width="4" height="6" fill="#16233f"/><circle cx="50" cy="5" r="2" fill="#b42318"/><rect x="30" y="26" width="40" height="3" fill="#16233f"/><rect x="34" y="29" width="4" height="9" fill="#16233f"/><rect x="48" y="29" width="4" height="9" fill="#16233f"/><rect x="62" y="29" width="4" height="9" fill="#16233f"/><rect x="28" y="38" width="44" height="3" fill="#16233f"/></svg><span class="badge">9</span></div>
-  <div class="cbody">
-    <div class="city">NEW DELHI · SOUTH ASIA</div>
-    <div class="hl">India backs 50% bigger parliament</div>
-    <div class="deck">Lok Sabha to grow 543 → ~816 seats; 33% women.</div>
-    <div class="why"><span class="whylabel">WHY</span> Frozen till 2051; sitting Mon.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">THE HINDU</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#f7e3ee"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><path d="M28 12 L28 26 Q28 32 36 32 L62 32 Q70 32 70 26 L70 20 L58 20 L56 12 Z" fill="#16233f"/><line x1="26" y1="38" x2="74" y2="38" stroke="#b42318" stroke-width="2.5"/><line x1="34" y1="32" x2="34" y2="38" stroke="#16233f" stroke-width="2"/><line x1="62" y1="32" x2="62" y2="38" stroke="#16233f" stroke-width="2"/></svg><span class="badge">10</span></div>
-  <div class="cbody">
-    <div class="city">TOKYO · EAST ASIA</div>
-    <div class="hl">Malinin smashes world record</div>
-    <div class="deck">114.81 in Tokyo short programme beats Chen's 113.97.</div>
-    <div class="why"><span class="whylabel">WHY</span> Olympic favourite status sealed.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">ISU</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#fdf3c2"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><polygon points="26,18 62,8 62,36 26,28" fill="#16233f"/><rect x="20" y="18" width="8" height="10" fill="#b42318"/><rect x="38" y="28" width="6" height="10" fill="#16233f"/><path d="M70 14 q6 8 0 16" stroke="#b42318" stroke-width="2.5" fill="none"/><path d="M76 10 q9 12 0 24" stroke="#b42318" stroke-width="2" fill="none"/></svg><span class="badge">11</span></div>
-  <div class="cbody">
-    <div class="city">MEXICO CITY · LATIN AMERICA</div>
-    <div class="hl">Mexico protests US tip line</div>
-    <div class="deck">Sheinbaum files formal complaint over DEA Sinaloa line.</div>
-    <div class="why"><span class="whylabel">WHY</span> 'Coordination, not subordination.'</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">REUTERS</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#e7e1f6"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><line x1="50" y1="14" x2="50" y2="40" stroke="#16233f" stroke-width="2.5"/><ellipse cx="44" cy="12" rx="3.5" ry="6" fill="#c9a227" transform="rotate(-25 44 12)"/><ellipse cx="56" cy="12" rx="3.5" ry="6" fill="#c9a227" transform="rotate(25 56 12)"/><ellipse cx="44" cy="20" rx="3.5" ry="6" fill="#c9a227" transform="rotate(-25 44 20)"/><ellipse cx="56" cy="20" rx="3.5" ry="6" fill="#c9a227" transform="rotate(25 56 20)"/><ellipse cx="50" cy="8" rx="3.5" ry="6" fill="#b42318"/><path d="M50 30 q-14 -2 -18 8" stroke="#16233f" stroke-width="2" fill="none"/><path d="M50 32 q14 -2 18 8" stroke="#16233f" stroke-width="2" fill="none"/></svg><span class="badge">12</span></div>
-  <div class="cbody">
-    <div class="city">ROME · WORLD</div>
-    <div class="hl">Hunger grips 16 hotspots</div>
-    <div class="deck">UN warns of famine risk in Sudan, Gaza, Yemen and more.</div>
-    <div class="why"><span class="whylabel">WHY</span> Worst outlook in years.</div>
-    <div class="cfoot"><span class="tag tag-rep">REPORTED</span><span class="src">FAO / WFP</span></div>
-  </div></div>
-<div class="card sm">
-  <div class="illus"><svg viewBox="0 0 100 44" preserveAspectRatio="xMidYMid slice"><rect width="100" height="44" fill="#d8e9f5"/><circle cx="82" cy="9" r="5" fill="#f2d38a"/><path d="M26 30 a24 24 0 0 1 48 0 Z" fill="#16233f"/><rect x="20" y="30" width="60" height="5" rx="2" fill="#16233f"/><circle cx="50" cy="16" r="4" fill="#c9a227"/><rect x="47" y="20" width="6" height="8" fill="#c9a227"/></svg><span class="badge">13</span></div>
-  <div class="cbody">
-    <div class="city">BOGOR · SE ASIA</div>
-    <div class="hl">Indonesia ends search for miners</div>
-    <div class="deck">13 dead, 14 missing after flooded Pongkor gold mine.</div>
-    <div class="why"><span class="whylabel">WHY</span> 11 escaped alive.</div>
-    <div class="cfoot"><span class="tag tag-off">OFFICIAL</span><span class="src">BASARNAS</span></div>
-  </div></div></div>
-<div class="alsoon"><h2>ALSO ON — FRIDAY 27 NOVEMBER &nbsp;·&nbsp; STORIES 14–47</h2><div class="list"><div class="li"><span class="ln">14</span> <span class="lcity">NEW YORK</span> — Black Friday online sales head for $13bn. <span class="ldeck">$9.7bn by 6:30pm ET, up 12.8%.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">15</span> <span class="lcity">NEW YORK</span> — Nor'easter leaves 900,000+ in the dark. <span class="ldeck">Wettest Thanksgiving: 2.18in in Central Park.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">16</span> <span class="lcity">WASHINGTON</span> — Hackers breach Air Force Cloud One. <span class="ldeck">Dozens of defence systems hit.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">17</span> <span class="lcity">WASHINGTON</span> — Trump demands GDP probe. <span class="ldeck">Calls 4.3% growth 'fake'.</span> <span class="lsrc">(TBR)</span></div>
-<div class="li"><span class="ln">18</span> <span class="lcity">WASHINGTON</span> — Nvidia halts AI server shipments to SE Asia. <span class="ldeck">Dell, Super Micro hit by new US rule.</span> <span class="lsrc">(TBR)</span></div>
-<div class="li"><span class="ln">19</span> <span class="lcity">WASHINGTON</span> — Supreme Court to weigh Trump asylum suspension. <span class="ldeck">Justices take up border powers case.</span> <span class="lsrc">(TBR)</span></div>
-<div class="li"><span class="ln">20</span> <span class="lcity">WASHINGTON</span> — Trump proposes tariffs on 14 partners. <span class="ldeck">Targets Japan, Malaysia, Singapore, Vietnam.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">21</span> <span class="lcity">BRASÍLIA</span> — Brazil jobless rate matches record low 5.1%. <span class="ldeck">103.7m in work, a record.</span> <span class="lsrc">(IBGE)</span></div>
-<div class="li"><span class="ln">22</span> <span class="lcity">CARACAS</span> — Venezuela weighs easing curbs on opposition. <span class="ldeck">Move comes ahead of Sunday's vote.</span> <span class="lsrc">(OC)</span></div>
-<div class="li"><span class="ln">23</span> <span class="lcity">LIMA</span> — Eight killed in army helicopter crash. <span class="ldeck">Mi-17 down in VRAEM; pilot survives.</span> <span class="lsrc">(XINHUA)</span></div>
-<div class="li"><span class="ln">24</span> <span class="lcity">SAN JOSÉ</span> — Costa Rica bars UN rapporteur. <span class="ldeck">UN rights chief 'deeply concerned'.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">25</span> <span class="lcity">MONTEVIDEO</span> — Uruguay's CPTPP entry nears finish. <span class="ldeck">Members push early conclusion.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">26</span> <span class="lcity">BRUSSELS</span> — EU summit ends with no budget deal. <span class="ldeck">€45bn Ukraine loan deferred.</span> <span class="lsrc">(AP)</span></div>
-<div class="li"><span class="ln">27</span> <span class="lcity">PARIS</span> — France slips into recession. <span class="ldeck">Q3 revised to −0.2%; exports fall 1.6%.</span> <span class="lsrc">(INSEE)</span></div>
-<div class="li"><span class="ln">28</span> <span class="lcity">PARIS</span> — French inflation eases to 2.9%. <span class="ldeck">Down from 3.4% in October, INSEE says.</span> <span class="lsrc">(INSEE)</span></div>
-<div class="li"><span class="ln">29</span> <span class="lcity">OSLO</span> — Norse Atlantic unit files for bankruptcy. <span class="ldeck">All flights cancelled.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">30</span> <span class="lcity">PARIS</span> — AFP Forum still offline after cyberattack. <span class="ldeck">Hack began 1:30am Thu; no culprit named.</span> <span class="lsrc">(AFP)</span></div>
-<div class="li"><span class="ln">31</span> <span class="lcity">MADRID</span> — Spain votes Sunday; Sánchez trails. <span class="ldeck">PM makes final pitch to defy the polls.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">32</span> <span class="lcity">FRANKFURT</span> — ECB pick: de Cos to succeed Lagarde. <span class="ldeck">Lagarde steps down in Feb.</span> <span class="lsrc">(TBR)</span></div>
-<div class="li"><span class="ln">33</span> <span class="lcity">KYIV</span> — Zelensky tells BBC: Putin 'can't be a friend'. <span class="ldeck">'Patriot delays cost lives.'</span> <span class="lsrc">(BBC)</span></div>
-<div class="li"><span class="ln">34</span> <span class="lcity">BOLOGNA</span> — Italy reach Davis Cup final. <span class="ldeck">Musetti stars in 2–1 win over Czechia.</span> <span class="lsrc">(ATP)</span></div>
-<div class="li"><span class="ln">35</span> <span class="lcity">KUWAIT CITY</span> — Italy summons Iran envoy over Kuwait attack. <span class="ldeck">Thu attack hurt 2 Italians.</span> <span class="lsrc">(TBS)</span></div>
-<div class="li"><span class="ln">36</span> <span class="lcity">GAZA CITY</span> — Israeli strikes kill 10, incl. Hamas official. <span class="ldeck">Abu Nada dead; Doha talks collapse.</span> <span class="lsrc">(ANI)</span></div>
-<div class="li"><span class="ln">37</span> <span class="lcity">ANKARA</span> — Erdogan signs Mecca defence pact. <span class="ldeck">Pact with Pakistan, Saudi Arabia.</span> <span class="lsrc">(ANI)</span></div>
-<div class="li"><span class="ln">38</span> <span class="lcity">KAMPALA</span> — Uganda launches Africa's first mRNA Ebola trial. <span class="ldeck">Tested in children 1+; 224 volunteers.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">39</span> <span class="lcity">KINSHASA</span> — Congo Ebola toll passes 12,000 cases. <span class="ldeck">5,904 deaths; 2nd-largest on record.</span> <span class="lsrc">(ANI)</span></div>
-<div class="li"><span class="ln">40</span> <span class="lcity">KARACHI</span> — Building collapse kills 7, 14 missing. <span class="ldeck">Five-storey block falls.</span> <span class="lsrc">(ANI)</span></div>
-<div class="li"><span class="ln">41</span> <span class="lcity">TOKYO</span> — Core inflation hits 2.9%, a 16-month high. <span class="ldeck">BOJ under pressure to hike.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">42</span> <span class="lcity">PYONGYANG</span> — Kim tours nuclear weapons factories. <span class="ldeck">Wider tactical nuclear deployment.</span> <span class="lsrc">(KCNA)</span></div>
-<div class="li"><span class="ln">43</span> <span class="lcity">HANOI</span> — CPTPP opens talks with UAE, Indonesia, Philippines. <span class="ldeck">Biggest expansion yet.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">44</span> <span class="lcity">HANOI</span> — Costa Rica holds off signing CPTPP protocol. <span class="ldeck">Talks done in May; signature skipped.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">45</span> <span class="lcity">CANBERRA</span> — Australia sanctions two over Iran-linked arson. <span class="ldeck">Named over 2024 Sydney, Melbourne attacks.</span> <span class="lsrc">(REUTERS)</span></div>
-<div class="li"><span class="ln">46</span> <span class="lcity">CHRISTCHURCH</span> — Black Caps reach 246/5 on day one. <span class="ldeck">Latham 59 in his 300th match.</span> <span class="lsrc">(ICC)</span></div>
-<div class="li"><span class="ln">47</span> <span class="lcity">OIL</span> — Oil climbs as Hormuz attacks bite. <span class="ldeck">Brent nears $98; first weekly gain in a month.</span> <span class="lsrc">(REUTERS)</span></div></div></div>
-<div class="bottom">
-  <div class="bcol mapcol"><h3>WHERE IT HAPPENED</h3><svg viewBox="0 0 300 150" width="200" height="100">
-<polygon points="-168,66 -140,70 -125,72 -110,73 -95,80 -85,70 -75,72 -65,60 -55,52 -60,46 -70,42 -75,35 -80,32 -85,29 -90,21 -95,19 -97,16 -105,20 -110,23 -115,30 -120,34 -125,40 -125,48 -135,58 -150,60 -165,60" fill="#dde2cf" stroke="#b3b99b" stroke-width="0.7"/>
-<polygon points="-80,10 -75,7 -70,12 -60,8 -52,5 -50,0 -40,-5 -35,-8 -40,-20 -48,-28 -55,-35 -65,-40 -70,-50 -73,-40 -70,-30 -70,-18 -75,-15 -80,-5 -80,5" fill="#dde2cf" stroke="#b3b99b" stroke-width="0.7"/>
-<polygon points="-10,36 -9,43 -2,48 -5,50 0,51 5,53 8,55 10,58 18,56 20,54 24,58 28,60 30,62 25,65 20,70 15,68 10,62 5,58 0,55 -5,50 -10,45" fill="#dde2cf" stroke="#b3b99b" stroke-width="0.7"/>
-<polygon points="-17,15 -15,25 -10,31 -5,35 0,36 10,37 20,32 30,31 35,28 40,22 43,12 48,11 51,10 48,0 40,-5 40,-15 35,-25 32,-28 25,-35 18,-35 15,-28 12,-18 10,-5 8,4 0,5 -8,5 -13,8 -17,12" fill="#dde2cf" stroke="#b3b99b" stroke-width="0.7"/>
-<polygon points="30,62 40,68 55,70 70,72 90,75 110,76 130,72 150,70 170,66 178,65 170,60 160,55 155,50 142,45 140,40 135,35 130,33 127,35 122,38 120,32 115,25 110,20 105,10 100,8 95,15 90,22 85,20 80,15 77,8 75,20 70,25 60,25 55,28 50,30 45,30 40,35 35,36 30,40 28,45 30,50 30,58" fill="#dde2cf" stroke="#b3b99b" stroke-width="0.7"/>
-<polygon points="114,-22 114,-30 115,-35 120,-34 125,-32 130,-32 135,-35 140,-38 145,-38 150,-37 153,-32 153,-27 150,-22 146,-19 142,-15 142,-11 137,-12 135,-15 132,-12 130,-13 126,-14 122,-17 118,-20" fill="#dde2cf" stroke="#b3b99b" stroke-width="0.7"/>
-<ellipse cx="140" cy="38" rx="4" ry="7" fill="#dde2cf" stroke="#b3b99b"/>
-<ellipse cx="175" cy="131" rx="3" ry="6" fill="#dde2cf" stroke="#b3b99b"/>
-<ellipse cx="150" cy="39" rx="2.5" ry="4" fill="#dde2cf" stroke="#b3b99b"/>
-<ellipse cx="239" cy="96" rx="4" ry="2.5" fill="#dde2cf" stroke="#b3b99b"/>
-<ellipse cx="246" cy="98" rx="3" ry="2" fill="#dde2cf" stroke="#b3b99b"/>
-<ellipse cx="252" cy="94" rx="2.5" ry="2" fill="#dde2cf" stroke="#b3b99b"/>
-<polygon points="-55,60 -45,60 -40,65 -30,68 -25,70 -35,75 -50,75 -58,70 -58,64" fill="#dde2cf" stroke="#b3b99b" stroke-width="0.7"/>
-<g><circle cx="198" cy="65" r="5.5" fill="#16233f"/><text x="198" y="67.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">1</text></g><g><circle cx="251" cy="59" r="5.5" fill="#16233f"/><text x="251" y="61.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">2</text></g><g><circle cx="293" cy="128" r="5.5" fill="#16233f"/><text x="293" y="130.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">3</text></g><g><circle cx="177" cy="42" r="5.5" fill="#16233f"/><text x="177" y="44.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">4</text></g><g><circle cx="163" cy="36" r="5.5" fill="#16233f"/><text x="163" y="38.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">5</text></g><g><circle cx="183" cy="94" r="5.5" fill="#16233f"/><text x="183" y="96.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">6</text></g><g><circle cx="87" cy="45" r="5.5" fill="#16233f"/><text x="87" y="47.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">7</text></g><g><circle cx="148" cy="37" r="5.5" fill="#16233f"/><text x="148" y="39.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">8</text></g><g><circle cx="214" cy="62" r="5.5" fill="#16233f"/><text x="214" y="64.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">9</text></g><g><circle cx="267" cy="54" r="5.5" fill="#16233f"/><text x="267" y="56.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">10</text></g><g><circle cx="68" cy="71" r="5.5" fill="#16233f"/><text x="68" y="73.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">11</text></g><g><circle cx="158" cy="50" r="5.5" fill="#16233f"/><text x="158" y="52.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">12</text></g><g><circle cx="239" cy="96" r="5.5" fill="#16233f"/><text x="239" y="98.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">13</text></g><g><circle cx="110" cy="106" r="5.5" fill="#16233f"/><text x="110" y="108.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">14</text></g><g><circle cx="274" cy="125" r="5.5" fill="#16233f"/><text x="274" y="127.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">15</text></g><g><circle cx="238" cy="69" r="5.5" fill="#16233f"/><text x="238" y="71.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#fff" font-family="Arial,Helvetica,sans-serif">16</text></g>
-</svg><div style="font-size:7px;color:#777;margin-top:2px">16 pinned stories — numbered as on this page.</div></div>
-  <div class="bcol dcwrap">
-    <div class="dcbox"><h4>LEFT OUT — NOT 27 NOV</h4><div class="dc"><b>25 NOV</b> — Macy's parade postponed — first in 100 years (decided Wed).</div><div class="dc"><b>26 NOV</b> — Kuwait strike hurt 2 Italian technicians; Jazan refinery hit.</div><div class="dc"><b>26 NOV</b> — Thanksgiving storm makes landfall; AFP Forum hacked 1:30am.</div><div class="dc"><b>26 NOV</b> — Norse Atlantic suspends flights after 'critical' warning.</div></div>
-    <div class="dcbox"><h4>NOT YET — AFTER 27 NOV</h4><div class="dc"><b>28 NOV</b> — Taiwan recall vote; Victoria state election.</div><div class="dc"><b>29 NOV</b> — Spain votes; Davis Cup final in Bologna.</div><div class="dc"><b>30 NOV</b> — India special session on delimitation.</div></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day — Friday 27 November 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #f6f0dd; }
+  .sheet { width: 1024px; height: 1024px; overflow: hidden; background: #f6f0dd;
+    padding: 0 16px; font-family: Georgia, 'Times New Roman', serif; color: #16233f; }
+  .band { background: #16233f; color: #ffffff; font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700; font-size: 12px; letter-spacing: 2.5px; text-align: center;
+    padding: 3px 0 2px; margin: 0 -16px; }
+  .mast { text-align: center; padding-top: 3px; }
+  .mast h1 { font-size: 38px; line-height: 1; letter-spacing: 1px; color: #16233f; }
+  .mast .dateline { font-style: italic; font-size: 12.5px; color: #55524a; margin-top: 1px; }
+  .mast .sub { font-style: italic; font-size: 13px; color: #b3261e; margin-top: 0; }
+  .chips { display: flex; justify-content: center; gap: 6px; margin-top: 3px; }
+  .chip { background: #f0e6c8; border: 1px solid #cbbb85; border-radius: 10px;
+    padding: 2px 8px; font-family: Arial, Helvetica, sans-serif; font-weight: 700;
+    font-size: 10px; letter-spacing: .5px; color: #16233f; white-space: nowrap; }
+  .utc { border-top: 1px solid #c9b98a; border-bottom: 1px solid #c9b98a; margin-top: 4px;
+    padding: 1px 2px; text-align: center; font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.5px; color: #5a5648; }
+  .utc b { color: #16233f; }
+  .utc span.sep { color: #b9ad8a; padding: 0 3px; }
+  .nums { display: flex; background: #fde9d8; border-bottom: 2px solid #16233f;
+    margin-top: 4px; padding: 2px 0 1px; }
+  .numcell { flex: 1; text-align: center; border-left: 1px solid #e2cdb2; }
+  .numcell:first-child { border-left: none; }
+  .numcell .num { font-size: 28px; font-weight: 700; line-height: 0.95; color: #16233f; }
+  .numcell .numlab { font-family: Arial, Helvetica, sans-serif; font-size: 8.5px;
+    letter-spacing: 1px; color: #6b6552; margin-top: 2px; }
+  .row { display: flex; gap: 7px; }
+  .card { background: #fffef8; border: 1px solid #d5c9a8; border-radius: 3px;
+    overflow: hidden; display: flex; flex-direction: column; }
+  .art { position: relative; flex: none; }
+  .art svg { display: block; width: 100%; height: 100%; }
+  .badge { position: absolute; left: 6px; top: 6px; width: 22px; height: 22px;
+    border-radius: 50%; background: #16233f; color: #fff; font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700; font-size: 12px; display: flex; align-items: center; justify-content: center; }
+  .cbody { padding: 4px 8px; flex: 1; display: flex; flex-direction: column; }
+  .kick { font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-size: 9.5px;
+    letter-spacing: .3px; color: #b3261e; }
+  .hed { font-size: 15px; font-weight: 700; line-height: 1.12; color: #16233f; margin-top: 1px; }
+  .dek { font-size: 12px; line-height: 1.25; color: #33302a; margin-top: 1px; }
+  .why { font-size: 11px; line-height: 1.3; color: #33302a; margin-top: 2px; }
+  .why b { color: #b3261e; font-family: Arial, Helvetica, sans-serif; font-size: 10px; }
+  .cfoot { margin-top: auto; border-top: 1px solid #e3dcc4; padding-top: 3px;
+    display: flex; justify-content: space-between; align-items: center; }
+  .tag { background: #16233f; color: #fff; font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700; font-size: 8.5px; letter-spacing: .5px; padding: 2px 6px; border-radius: 2px; }
+  .tag.rep { background: #c9a227; color: #16233f; }
+  .src { font-family: Arial, Helvetica, sans-serif; font-size: 8px;
+    letter-spacing: 0; color: #8a8570; }
+  .bigrow { margin-top: 6px; }
+  .bigcard { flex: 0 0 324px; }
+  .bigcard .art { height: 42px; }
+  .smallrow { margin-top: 6px; }
+  .smallcard { flex: 0 0 193px; }
+  .smallcard .art { height: 34px; }
+  .smallcard .hed { font-size: 11.5px; line-height: 1.1; }
+  .smallcard .dek { font-size: 10px; line-height: 1.25; }
+  .smallcard .why { font-size: 9.5px; }
+  .alsohead { margin-top: 4px; border-bottom: 2px solid #16233f; padding-bottom: 3px;
+    font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-size: 14px;
+    letter-spacing: 1px; color: #16233f; }
+  .alsocols { display: flex; gap: 7px; margin-top: 3px; }
+  .acol { flex: 0 0 324px; }
+  .aitem { font-size: 9px; line-height: 1.05; color: #2c2a26; margin-bottom: 0; }
+  .aitem b { color: #16233f; }
+  .aitem .asrc { color: #8a8570; font-size: 10px; }
+  .bottomrow { margin-top: 3px; }
+  .box { background: #fffef8; border: 1px solid #d5c9a8; border-radius: 3px;
+    flex: 0 0 324px; height: 140px; padding: 6px 9px; overflow: hidden; }
+  .boxtitle { font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-size: 13px;
+    letter-spacing: .8px; color: #16233f; margin-bottom: 4px; }
+  .mapcap { font-style: italic; font-size: 9.5px; color: #6b6552; margin-top: 2px; }
+  .dc { display: flex; gap: 10px; }
+  .dc h4 { font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-size: 11px;
+    color: #b3261e; margin-bottom: 2px; }
+  .dc p { font-size: 9px; line-height: 1.3; color: #2c2a26; margin-bottom: 2px; }
+  .dc p b { color: #16233f; }
+  .readtxt { font-size: 10.5px; line-height: 1.42; color: #2c2a26; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: -1px; }
+  .fineprint { margin-top: 2px; border-top: 1px solid #d5c9a8; padding-top: 2px;
+    font-family: Arial, Helvetica, sans-serif; font-size: 8px; line-height: 1.4; color: #5a5648; }
+  .fineprint b { color: #16233f; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="band">47 STORIES &middot; 11 REGIONS &middot; ALL FROM FRIDAY 27 NOVEMBER 2026</div>
+  <div class="mast">
+    <h1>THE WORLD IN ONE DAY</h1>
+    <div class="dateline">Friday 27 November 2026 &mdash; 47 stories &middot; 11 regions &middot; one day, the whole planet</div>
+    <div class="sub">US disables Iran blockade runner &middot; China&rsquo;s stocks soar 4.2% &middot; New Zealand coalition one seat short</div>
   </div>
-  <div class="bcol legendcol"><h3>READING THIS PAGE</h3>
-    <p><span class="sw" style="background:#16233f"></span><b>OFFICIAL</b> — confirmed by the source itself &nbsp; <span class="sw" style="background:#c9a227"></span><b>REPORTED</b> — reported by a newsroom</p>
-    <p>Every story is dated Friday 27 November 2026. What happened on other days is listed under DATE CHECK, not in the stories. Numbers at the top are the day's biggest figures.</p>
-    <p>All scenes are drawn illustrations, not photos.</p>
+  <div class="chips">
+    <span class="chip">N. AMERICA 8</span><span class="chip">LATIN AMERICA 6</span><span class="chip">EUROPE 10</span><span class="chip">E. EUROPE 2</span><span class="chip">MIDDLE EAST 4</span><span class="chip">AFRICA 3</span><span class="chip">SOUTH ASIA 2</span><span class="chip">EAST ASIA 4</span><span class="chip">SE ASIA 3</span><span class="chip">OCEANIA 3</span><span class="chip">WORLD 2</span>
+  </div>
+  <div class="utc"><b>03:12</b> GULF OF OMAN &mdash; Tanker disabled<span class="sep">&middot;</span><b>06:40</b> KYIV &mdash; 155 drones<span class="sep">&middot;</span><b>07:45</b> SHANGHAI &mdash; Stocks +4.2%<span class="sep">&middot;</span><b>08:20</b> TOKYO &mdash; Malinin record<span class="sep">&middot;</span><b>10:15</b> BERLIN &mdash; Budget passes<span class="sep">&middot;</span><b>11:20</b> WELLINGTON &mdash; Coalition short</div>
+  <div class="nums">
+    <div class="numcell"><div class="num">155</div><div class="numlab">DRONES FIRED AT UKRAINE</div></div>
+    <div class="numcell"><div class="num">+4.2%</div><div class="numlab">CSI 300 JUMP IN CHINA</div></div>
+    <div class="numcell"><div class="num">65/130</div><div class="numlab">NZ COALITION SEATS</div></div>
+    <div class="numcell"><div class="num">&euro;556bn</div><div class="numlab">GERMAN BUDGET</div></div>
+    <div class="numcell"><div class="num">123</div><div class="numlab">MACKENZIE MANSLAUGHTER COUNTS</div></div>
+  </div>
+  <div class="row bigrow">
+    <div class="card bigcard">
+      <div class="art" style="background:#d8e9f5">
+        <svg viewBox="0 0 324 52" preserveAspectRatio="none"><rect x="0" y="40" width="324" height="12" fill="#7fb3d9"/><path d="M0,40 Q40,34 80,40 T160,40 T240,40 T324,40 L324,52 L0,52 Z" fill="#5b96c4"/><polygon points="58,32 262,32 246,48 74,48" fill="#16233f"/><rect x="150" y="20" width="58" height="12" fill="#16233f"/><rect x="206" y="6" width="4" height="26" fill="#16233f"/><polygon points="210,6 230,11 210,16" fill="#cb3718"/><rect x="96" y="24" width="34" height="8" fill="#f6f0dd"/></svg>
+        <div class="badge">1</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">GULF OF OMAN &middot; MIDDLE EAST</div>
+        <div class="hed">US disables Iran blockade runner</div>
+        <div class="dek">Palau-flagged tanker struck off Bandar Abbas; crew unharmed.</div>
+        <div class="why"><b>WHY IT MATTERS</b> 15th shadow-fleet vessel disabled.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">CENTCOM</span></div>
+      </div>
+    </div>
+    <div class="card bigcard">
+      <div class="art" style="background:#fde8d8">
+        <svg viewBox="0 0 324 52" preserveAspectRatio="none"><rect x="128" y="30" width="34" height="22" fill="#16233f"/><rect x="180" y="18" width="34" height="34" fill="#16233f"/><rect x="232" y="8" width="34" height="44" fill="#cb3718"/><polyline points="18,44 88,34 148,36 208,20 292,8" fill="none" stroke="#cb3718" stroke-width="4"/><rect x="0" y="50" width="324" height="2" fill="#d8cbb0"/></svg>
+        <div class="badge">2</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">SHANGHAI &middot; EAST ASIA</div>
+        <div class="hed">China&rsquo;s stocks soar</div>
+        <div class="dek">CSI 300 jumps 4.2% as state funds buy.</div>
+        <div class="why"><b>WHY IT MATTERS</b> Biggest rally since Oct 2024.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">REUTERS</span></div>
+      </div>
+    </div>
+    <div class="card bigcard">
+      <div class="art" style="background:#e2f0dc">
+        <svg viewBox="0 0 324 52" preserveAspectRatio="none"><rect x="58" y="40" width="208" height="8" fill="#cb3718"/><rect x="80" y="18" width="164" height="22" fill="#16233f"/><polygon points="70,18 162,4 254,18" fill="#16233f"/><rect x="100" y="20" width="6" height="18" fill="#e2f0dc"/><rect x="130" y="20" width="6" height="18" fill="#e2f0dc"/><rect x="160" y="20" width="6" height="18" fill="#e2f0dc"/><rect x="190" y="20" width="6" height="18" fill="#e2f0dc"/><rect x="220" y="20" width="6" height="18" fill="#e2f0dc"/><rect x="152" y="28" width="20" height="12" fill="#e2f0dc"/></svg>
+        <div class="badge">3</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">WELLINGTON &middot; OCEANIA</div>
+        <div class="hed">NZ coalition one seat short</div>
+        <div class="dek">National bloc wins 65 of 130; Opportunity Party holds 7.</div>
+        <div class="why"><b>WHY IT MATTERS</b> A 7-MP party decides the government.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">ELECTORAL COMMISSION</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="row smallrow">
+    <div class="card smallcard">
+      <div class="art" style="background:#f6dcea">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><line x1="66" y1="20" x2="38" y2="8" stroke="#16233f" stroke-width="3"/><line x1="126" y1="20" x2="154" y2="8" stroke="#16233f" stroke-width="3"/><line x1="80" y1="36" x2="70" y2="44" stroke="#16233f" stroke-width="3"/><line x1="112" y1="36" x2="122" y2="44" stroke="#16233f" stroke-width="3"/><ellipse cx="96" cy="26" rx="34" ry="12" fill="#16233f"/><circle cx="96" cy="26" r="5" fill="#cb3718"/><rect x="28" y="5" width="24" height="4" fill="#16233f"/><rect x="140" y="5" width="24" height="4" fill="#16233f"/></svg>
+        <div class="badge">4</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">KYIV &middot; E. EUROPE</div>
+        <div class="hed">Russia fires 155 drones</div>
+        <div class="dek">110 downed; 27 sites hit; one killed in Zaporizhzhia.</div>
+        <div class="why"><b>WHY</b> Jet-powered Shaheds: a faster threat.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">UKRINFORM</span></div>
+      </div>
+    </div>
+    <div class="card smallcard">
+      <div class="art" style="background:#fdf3c2">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><path d="M28,40 L28,30 A68,32 0 0 1 165,30 L165,40 Z" fill="#16233f"/><rect x="22" y="40" width="149" height="4" fill="#16233f"/><rect x="52" y="30" width="5" height="10" fill="#fdf3c2"/><rect x="80" y="30" width="5" height="10" fill="#fdf3c2"/><rect x="108" y="30" width="5" height="10" fill="#fdf3c2"/><rect x="136" y="30" width="5" height="10" fill="#fdf3c2"/></svg>
+        <div class="badge">5</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">BERLIN &middot; EUROPE</div>
+        <div class="hed">Germany passes &euro;556bn budget</div>
+        <div class="dek">Bundestag votes 317&ndash;260; borrowing &euro;210.4bn.</div>
+        <div class="why"><b>WHY</b> Defence &euro;109.7bn &mdash; post-war scale.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">BUNDESTAG</span></div>
+      </div>
+    </div>
+    <div class="card smallcard">
+      <div class="art" style="background:#e7e1f6">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><g transform="rotate(32 96 23)"><rect x="62" y="16" width="58" height="14" rx="7" fill="#16233f"/><polygon points="120,16 140,23 120,30" fill="#cb3718"/><polygon points="66,30 56,40 76,30" fill="#cb3718"/><polygon points="66,16 56,6 76,16" fill="#cb3718"/></g><circle cx="150" cy="10" r="4" fill="#c9a227"/></svg>
+        <div class="badge">6</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">MOMBASA &middot; AFRICA</div>
+        <div class="hed">Mackenzie guilty in Kenya</div>
+        <div class="dek">Cult leader convicted of 123 counts of manslaughter.</div>
+        <div class="why"><b>WHY</b> 200 years for 191 murders.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">REUTERS</span></div>
+      </div>
+    </div>
+    <div class="card smallcard">
+      <div class="art" style="background:#d8e9f5">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><line x1="96" y1="6" x2="96" y2="42" stroke="#16233f" stroke-width="3"/><line x1="40" y1="10" x2="152" y2="10" stroke="#16233f" stroke-width="3"/><path d="M40,10 L28,34 L52,34 Z" fill="#16233f"/><path d="M152,10 L140,34 L164,34 Z" fill="#16233f"/><rect x="84" y="42" width="24" height="3" fill="#16233f"/><circle cx="96" cy="5" r="3" fill="#c9a227"/></svg>
+        <div class="badge">7</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">OTTAWA &middot; N. AMERICA</div>
+        <div class="hed">Canada&rsquo;s top court upholds Bill 21</div>
+        <div class="dek">Quebec&rsquo;s law survives 6&ndash;1; face-covering rule struck.</div>
+        <div class="why"><b>WHY</b> Notwithstanding clause stands.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">SUPREME COURT OF CANADA</span></div>
+      </div>
+    </div>
+    <div class="card smallcard">
+      <div class="art" style="background:#fde8d8">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><rect x="58" y="4" width="77" height="38" rx="9" fill="#16233f"/><polyline points="76,24 89,35 118,13" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="badge">8</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">LONDON &middot; EUROPE</div>
+        <div class="hed">Cyber incident hits UK benefits</div>
+        <div class="dek">DWP services offline since Thu night; payments unaffected.</div>
+        <div class="why"><b>WHY</b> No evidence of data loss.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">GOV.UK</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="row smallrow">
+    <div class="card smallcard">
+      <div class="art" style="background:#e2f0dc">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><path d="M28,40 L28,30 A68,32 0 0 1 165,30 L165,40 Z" fill="#16233f"/><rect x="22" y="40" width="149" height="4" fill="#16233f"/><rect x="52" y="30" width="5" height="10" fill="#e2f0dc"/><rect x="80" y="30" width="5" height="10" fill="#e2f0dc"/><rect x="108" y="30" width="5" height="10" fill="#e2f0dc"/><rect x="136" y="30" width="5" height="10" fill="#e2f0dc"/><circle cx="150" cy="12" r="5" fill="#c9a227"/></svg>
+        <div class="badge">9</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">NEW DELHI &middot; SOUTH ASIA</div>
+        <div class="hed">India backs 50% bigger parliament</div>
+        <div class="dek">Lok Sabha to grow 543 &rarr; ~816 seats; 33% women.</div>
+        <div class="why"><b>WHY</b> Frozen till 2051; sitting Mon.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">THE HINDU</span></div>
+      </div>
+    </div>
+    <div class="card smallcard">
+      <div class="art" style="background:#f7e3ee">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><path d="M62,38 L62,16 Q62,10 70,10 L86,10 Q94,10 94,18 L94,28 L126,28 L126,38 Z" fill="#16233f"/><rect x="58" y="40" width="72" height="3" fill="#8a8570"/><circle cx="70" cy="20" r="2" fill="#f7e3ee"/><circle cx="70" cy="27" r="2" fill="#f7e3ee"/><path d="M132,12 Q150,20 132,30" fill="none" stroke="#cb3718" stroke-width="3"/></svg>
+        <div class="badge">10</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">TOKYO &middot; EAST ASIA</div>
+        <div class="hed">Malinin smashes world record</div>
+        <div class="dek">114.81 in Tokyo short programme beats Chen&rsquo;s 113.97.</div>
+        <div class="why"><b>WHY</b> Olympic favourite status sealed.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">ISU</span></div>
+      </div>
+    </div>
+    <div class="card smallcard">
+      <div class="art" style="background:#fdf3c2">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><polygon points="42,16 42,32 82,42 82,6" fill="#16233f"/><rect x="82" y="14" width="10" height="20" fill="#16233f"/><path d="M100,14 Q112,24 100,34" fill="none" stroke="#cb3718" stroke-width="4"/><path d="M112,10 Q130,24 112,38" fill="none" stroke="#cb3718" stroke-width="4"/></svg>
+        <div class="badge">11</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">MEXICO CITY &middot; LATIN AMERICA</div>
+        <div class="hed">Mexico protests US tip line</div>
+        <div class="dek">Sheinbaum files formal complaint over DEA Sinaloa line.</div>
+        <div class="why"><b>WHY</b> &lsquo;Coordination, not subordination.&rsquo;</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">REUTERS</span></div>
+      </div>
+    </div>
+    <div class="card smallcard">
+      <div class="art" style="background:#e7e1f6">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><line x1="96" y1="44" x2="96" y2="12" stroke="#8a6d1f" stroke-width="3"/><ellipse cx="82" cy="16" rx="6" ry="11" fill="#c9a227" transform="rotate(-28 82 16)"/><ellipse cx="110" cy="16" rx="6" ry="11" fill="#c9a227" transform="rotate(28 110 16)"/><ellipse cx="80" cy="28" rx="6" ry="10" fill="#c9a227" transform="rotate(-28 80 28)"/><ellipse cx="112" cy="28" rx="6" ry="10" fill="#c9a227" transform="rotate(28 112 28)"/><ellipse cx="96" cy="8" rx="5" ry="9" fill="#c9a227"/></svg>
+        <div class="badge">12</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">ROME &middot; WORLD</div>
+        <div class="hed">Hunger grips 16 hotspots</div>
+        <div class="dek">UN warns of famine risk in Sudan, Gaza, Yemen and more.</div>
+        <div class="why"><b>WHY</b> Worst outlook in years.</div>
+        <div class="cfoot"><span class="tag rep">REPORTED</span><span class="src">FAO / WFP</span></div>
+      </div>
+    </div>
+    <div class="card smallcard">
+      <div class="art" style="background:#d8e9f5">
+        <svg viewBox="0 0 193 46" preserveAspectRatio="none"><path d="M48,38 L48,26 A48,26 0 0 1 144,26 L144,38 Z" fill="#16233f"/><rect x="40" y="38" width="112" height="4" fill="#16233f"/><circle cx="96" cy="22" r="6" fill="#c9a227"/><rect x="92" y="28" width="8" height="8" fill="#c9a227"/></svg>
+        <div class="badge">13</div>
+      </div>
+      <div class="cbody">
+        <div class="kick">BOGOR &middot; SE ASIA</div>
+        <div class="hed">Indonesia ends search for miners</div>
+        <div class="dek">13 dead, 14 missing after flooded Pongkor gold mine.</div>
+        <div class="why"><b>WHY</b> 11 escaped alive.</div>
+        <div class="cfoot"><span class="tag">OFFICIAL</span><span class="src">BASARNAS</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="alsohead">ALSO ON &mdash; FRIDAY 27 NOVEMBER &nbsp;&middot;&nbsp; STORIES 14&ndash;47</div>
+  <div class="alsocols">
+    <div class="acol">
+      <p class="aitem"><b>14 NEW YORK &mdash;</b> Black Friday online sales head for $13bn. $9.7bn by 6:30pm ET, up 12.8%. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>15 NEW YORK &mdash;</b> Nor&rsquo;easter leaves 900,000+ in the dark. Wettest Thanksgiving: 2.18in in Central Park. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>16 WASHINGTON &mdash;</b> Hackers breach Air Force Cloud One. Dozens of defence systems hit. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>17 WASHINGTON &mdash;</b> Trump demands GDP probe. Calls 4.3% growth &lsquo;fake&rsquo;. <span class="asrc">(TBR)</span></p>
+      <p class="aitem"><b>18 WASHINGTON &mdash;</b> Nvidia halts AI server shipments to SE Asia. Dell, Super Micro hit by new US rule. <span class="asrc">(TBR)</span></p>
+      <p class="aitem"><b>19 WASHINGTON &mdash;</b> Supreme Court to weigh Trump asylum suspension. Justices take up border powers case. <span class="asrc">(TBR)</span></p>
+      <p class="aitem"><b>20 WASHINGTON &mdash;</b> Trump proposes tariffs on 14 partners. Targets Japan, Malaysia, Singapore, Vietnam. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>21 BRAS&Iacute;LIA &mdash;</b> Brazil jobless rate matches record low 5.1%. 103.7m in work, a record. <span class="asrc">(IBGE)</span></p>
+      <p class="aitem"><b>22 CARACAS &mdash;</b> Venezuela weighs easing curbs on opposition. Move comes ahead of Sunday vote. <span class="asrc">(OC)</span></p>
+      <p class="aitem"><b>23 LIMA &mdash;</b> Eight killed in army helicopter crash. Mi-17 down in VRAEM; pilot survives. <span class="asrc">(XINHUA)</span></p>
+      <p class="aitem"><b>24 SAN JOS&Eacute; &mdash;</b> Costa Rica bars UN rapporteur. UN rights chief &lsquo;deeply concerned&rsquo;. <span class="asrc">(REUTERS)</span></p>
+    </div>
+    <div class="acol">
+      <p class="aitem"><b>25 MONTEVIDEO &mdash;</b> Uruguay&rsquo;s CPTPP entry nears finish. Members push early conclusion. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>26 BRUSSELS &mdash;</b> EU summit ends with no budget deal. &euro;45bn Ukraine loan deferred. <span class="asrc">(AP)</span></p>
+      <p class="aitem"><b>27 PARIS &mdash;</b> France slips into recession. Q3 revised to &minus;0.2%; exports fall 1.6%. <span class="asrc">(INSEE)</span></p>
+      <p class="aitem"><b>28 PARIS &mdash;</b> French inflation eases to 2.9%. Down from 3.4% in October. INSEE says. <span class="asrc">(INSEE)</span></p>
+      <p class="aitem"><b>29 OSLO &mdash;</b> Norse Atlantic unit files for bankruptcy. All flights cancelled. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>30 PARIS &mdash;</b> AFP Forum still offline after cyberattack. Hack began 1:30am Thu; no culprit named. <span class="asrc">(AFP)</span></p>
+      <p class="aitem"><b>31 MADRID &mdash;</b> Spain votes Sunday; S&aacute;nchez trails. PM makes final pitch to defy the polls. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>32 FRANKFURT &mdash;</b> ECB pick: de Cos to succeed Lagarde. Lagarde steps down in Feb. <span class="asrc">(TBR)</span></p>
+      <p class="aitem"><b>33 KYIV &mdash;</b> Zelensky tells BBC: Putin &lsquo;can&rsquo;t be a friend&rsquo;. &lsquo;Patriot delays cost lives.&rsquo; <span class="asrc">(BBC)</span></p>
+      <p class="aitem"><b>34 BOLOGNA &mdash;</b> Italy reach Davis Cup final. Musetti stars in 2&ndash;1 win over Czechia. <span class="asrc">(ATP)</span></p>
+      <p class="aitem"><b>35 KUWAIT CITY &mdash;</b> Italy summons Iran envoy over Kuwait attack. Thu attack hurt 2 Italians. <span class="asrc">(TBS)</span></p>
+      <p class="aitem"><b>36 GAZA CITY &mdash;</b> Israeli strikes kill 10, incl. Hamas official. Abu Nada dead; Doha talks collapse. <span class="asrc">(ANI)</span></p>
+    </div>
+    <div class="acol">
+      <p class="aitem"><b>37 ANKARA &mdash;</b> Erdogan signs Mecca defence pact. Pact with Pakistan, Saudi Arabia. <span class="asrc">(ANI)</span></p>
+      <p class="aitem"><b>38 KAMPALA &mdash;</b> Uganda launches Africa&rsquo;s first mRNA Ebola trial. Tested in children 1+; 224 volunteers. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>39 KINSHASA &mdash;</b> Congo Ebola toll passes 12,000 cases. 5,904 deaths; 2nd-largest on record. <span class="asrc">(ANI)</span></p>
+      <p class="aitem"><b>40 KARACHI &mdash;</b> Building collapse kills 7, 14 missing. Five-storey block falls. <span class="asrc">(ANI)</span></p>
+      <p class="aitem"><b>41 TOKYO &mdash;</b> Core inflation hits 2.9%, a 16-month high. BOJ under pressure to hike. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>42 PYONGYANG &mdash;</b> Kim tours nuclear weapons factories. Wider tactical nuclear deployment. <span class="asrc">(KCNA)</span></p>
+      <p class="aitem"><b>43 HANOI &mdash;</b> CPTPP opens talks with UAE, Indonesia, Philippines. Biggest expansion yet. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>44 HANOI &mdash;</b> Costa Rica holds off signing CPTPP protocol. Talks done in May; signature skipped. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>45 CANBERRA &mdash;</b> Australia sanctions two over Iran-linked arson. Named over 2024 Sydney, Melbourne attacks. <span class="asrc">(REUTERS)</span></p>
+      <p class="aitem"><b>46 CHRISTCHURCH &mdash;</b> Black Caps reach 246/5 on day one. Latham 59 in his 300th match. <span class="asrc">(ICC)</span></p>
+      <p class="aitem"><b>47 OIL &mdash;</b> Oil climbs as Hormuz attacks bite. Brent nears $98; first weekly gain in a month. <span class="asrc">(REUTERS)</span></p>
+    </div>
+  </div>
+  <div class="row bottomrow">
+    <div class="box">
+      <div class="boxtitle">WHERE IT HAPPENED</div>
+      <svg viewBox="0 0 300 100" style="width:100%;height:92px;display:block">
+        <path d="M16,22 Q30,8 56,10 Q82,12 88,26 Q90,38 74,46 Q58,52 42,46 Q24,40 16,22 Z" fill="#dfe8d2" stroke="#c4d2b2" stroke-width="1"/>
+        <path d="M86,56 Q98,52 106,62 Q112,76 102,90 Q92,98 84,86 Q78,70 86,56 Z" fill="#dfe8d2" stroke="#c4d2b2" stroke-width="1"/>
+        <path d="M146,18 Q158,10 170,18 Q176,26 166,32 Q152,34 146,26 Z" fill="#dfe8d2" stroke="#c4d2b2" stroke-width="1"/>
+        <path d="M152,40 Q168,36 180,46 Q188,60 180,76 Q172,86 160,76 Q150,60 152,40 Z" fill="#dfe8d2" stroke="#c4d2b2" stroke-width="1"/>
+        <path d="M178,14 Q210,4 248,12 Q278,20 282,34 Q276,48 250,52 Q220,56 196,46 Q178,36 178,14 Z" fill="#dfe8d2" stroke="#c4d2b2" stroke-width="1"/>
+        <path d="M252,76 Q268,70 282,78 Q286,86 272,92 Q256,92 252,76 Z" fill="#dfe8d2" stroke="#c4d2b2" stroke-width="1"/>
+        <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff" text-anchor="middle">
+          <circle cx="204" cy="39" r="6.5" fill="#16233f"/><text x="204" y="42" font-size="7.5">1</text>
+          <circle cx="248" cy="32" r="6.5" fill="#16233f"/><text x="248" y="35" font-size="7.5">2</text>
+          <circle cx="279" cy="74" r="6.5" fill="#16233f"/><text x="279" y="77" font-size="7.5">3</text>
+          <circle cx="172" cy="21" r="6.5" fill="#16233f"/><text x="172" y="24" font-size="7.5">4</text>
+          <circle cx="160" cy="19" r="6.5" fill="#16233f"/><text x="160" y="22" font-size="7.5">5</text>
+          <circle cx="179" cy="53" r="6.5" fill="#16233f"/><text x="179" y="56" font-size="7.5">6</text>
+          <circle cx="60" cy="21" r="6.5" fill="#16233f"/><text x="60" y="24" font-size="7.5">7</text>
+          <circle cx="147" cy="17" r="6.5" fill="#16233f"/><text x="147" y="20" font-size="7.5">8</text>
+          <circle cx="213" cy="35" r="6.5" fill="#16233f"/><text x="213" y="38" font-size="7.5">9</text>
+          <circle cx="263" cy="27" r="6.5" fill="#16233f"/><text x="263" y="30" font-size="6.5">10</text>
+          <circle cx="46" cy="41" r="6.5" fill="#16233f"/><text x="46" y="44" font-size="6.5">11</text>
+          <circle cx="158" cy="29" r="6.5" fill="#16233f"/><text x="158" y="32" font-size="6.5">12</text>
+          <circle cx="241" cy="55" r="6.5" fill="#16233f"/><text x="241" y="58" font-size="6.5">13</text>
+          <circle cx="96" cy="61" r="6.5" fill="#16233f"/><text x="96" y="64" font-size="6.5">14</text>
+          <circle cx="269" cy="68" r="6.5" fill="#16233f"/><text x="269" y="71" font-size="6.5">15</text>
+          <circle cx="239" cy="41" r="6.5" fill="#16233f"/><text x="239" y="44" font-size="6.5">16</text>
+        </g>
+      </svg>
+      <div class="mapcap">16 pinned stories &mdash; numbered as on this page.</div>
+    </div>
+    <div class="box">
+      <div class="boxtitle" style="color:#b3261e">DATE CHECK</div>
+      <div class="dc">
+        <div style="flex:1.25">
+          <h4>LEFT OUT &mdash; NOT 27 NOV</h4>
+          <p><b>25 NOV &mdash;</b> Macy&rsquo;s parade postponed &mdash; first in 100 years (decided Wed).</p>
+          <p><b>26 NOV &mdash;</b> Kuwait strike hurt 2 Italian technicians; Jazan refinery hit.</p>
+          <p><b>26 NOV &mdash;</b> Thanksgiving storm makes landfall; AFP Forum hacked 1:30am.</p>
+          <p><b>26 NOV &mdash;</b> Norse Atlantic suspends flights after &lsquo;critical&rsquo; warning.</p>
+        </div>
+        <div style="flex:1">
+          <h4>NOT YET &mdash; AFTER 27 NOV</h4>
+          <p><b>28 NOV &mdash;</b> Taiwan recall vote; Victoria state election.</p>
+          <p><b>29 NOV &mdash;</b> Spain votes; Davis Cup final in Bologna.</p>
+          <p><b>30 NOV &mdash;</b> India special session on delimitation.</p>
+        </div>
+      </div>
+    </div>
+    <div class="box">
+      <div class="boxtitle">READING THIS PAGE</div>
+      <p class="readtxt"><span class="sw" style="background:#16233f"></span> <b>OFFICIAL</b> &mdash; confirmed by the source itself &nbsp;<span class="sw" style="background:#c9a227"></span> <b>REPORTED</b> &mdash; reported by a newsroom.</p>
+      <p class="readtxt" style="margin-top:5px">Every story is dated Friday 27 November 2026. What happened on other days is listed under DATE CHECK, not in the stories. Numbers at the top are the day&rsquo;s biggest figures.</p>
+      <p class="readtxt" style="margin-top:5px">All scenes are drawn illustrations, not photos.</p>
+    </div>
+  </div>
+  <div class="fineprint">
+    <b>PINS:</b> 1 Gulf of Oman &middot; 2 Shanghai &middot; 3 Wellington &middot; 4 Kyiv &middot; 5 Berlin &middot; 6 Mombasa &middot; 7 Ottawa &middot; 8 London &middot; 9 New Delhi &middot; 10 Tokyo &middot; 11 Mexico City &middot; 12 Rome &middot; 13 Bogor &middot; 14 Brasilia &middot; 15 Canberra &middot; 16 Hanoi<br>
+    <b>HOW SURE:</b> OFFICIAL = confirmed by the source &middot; REPORTED = reported by a newsroom &middot; CLAIM = one side&rsquo;s claim &middot; <b>SOURCES:</b> Reuters &middot; AP &middot; AFP &middot; BBC &middot; Xinhua &middot; ISU &middot; IBGE &middot; INSEE &middot; GOV.UK &middot; FAO/WFP &middot; Basarnas &middot; ATP &middot; ICC &middot; KCNA &middot; TBS &middot; ANI &middot; TBR &middot; OC
   </div>
 </div>
-<div class="footer"><b>PINS:</b> 1 Gulf of Oman · 2 Shanghai · 3 Wellington · 4 Kyiv · 5 Berlin · 6 Mombasa · 7 Ottawa · 8 London · 9 New Delhi · 10 Tokyo · 11 Mexico City · 12 Rome · 13 Bogor · 14 Brasília · 15 Canberra · 16 Hanoi<br><b>HOW SURE:</b> OFFICIAL = confirmed by the source · REPORTED = reported by a newsroom · CLAIM = one side's claim · <b>SOURCES:</b> Reuters · AP · AFP · BBC · Xinhua · ISU · IBGE · INSEE · GOV.UK · FAO/WFP · Basarnas · ATP · ICC · KCNA · TBS · ANI · TBR · OC</div>
-</div></body></html>
+</body>
+</html>
